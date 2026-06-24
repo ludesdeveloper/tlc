@@ -1,12 +1,12 @@
 # Autonomous Network Levels (ANL) — Telco Context
 
-## What is ANL?
+## 1. What is ANL?
 
 [Autonomous Network Levels (ANL) is a maturity framework defined by TM Forum to measure how autonomous a telecom network's operations are.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-model/) [It ranges from Level 0 (fully manual) to Level 5 (fully autonomous), analogous to self-driving car autonomy levels.](https://inform.tmforum.org/research-and-analysis/reports/autonomous-networks-exploring-the-evolution-from-level-0-to-level-5) [The standard is grounded in IG1252 (general methodology) and IG1392 (assessment & certification whitepaper).](https://www.tmforum.org/resources/introductory-guide/ig1392-autonomous-networks-levels-assessment-and-certification-whitepaper-v2-0-0/)
 
 ---
 
-## ANL Level Definitions
+## 2. ANL Level Definitions
 
 | Level | Name | Description |
 |-------|------|-------------|
@@ -19,7 +19,17 @@
 
 ---
 
-## Use Cases by ANL Level
+## 3. Why ANL Matters for Telco Transformation
+
+- [ANL provides a common language for benchmarking network automation maturity across operators and vendors.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-model/)
+- [It helps telcos prioritize AI/ML investment in operations, including AIOps and closed-loop automation.](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
+- [Higher autonomy levels directly reduce OpEx — China Mobile saved over 3,200 person-years of manual labour at L4.](https://www.telecoms.com/partner-content/china-mobile-accelerates-toward-ai-powered-l4-autonomous-network)
+- [ANL underpins 5G and beyond network management strategies for self-organizing and self-optimizing networks.](https://www.rcrwireless.com/20260519/carriers/road-to-level-4-point-solutions-wall-to-wall-autonomy-tm-forum)
+- [It is increasingly linked to GenAI and agentic AI use cases in network operations.](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
+
+---
+
+## 4. Use Cases by ANL Level
 
 ### L0 — Manual
 
@@ -118,168 +128,7 @@
 
 ---
 
-## Industry Status (as of 2026)
-
-- [TM Forum reports a "significant change" milestone — more operators are validating Level 4 attainment in specific network domains.](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum)
-- [Asian telcos, especially China Mobile, are recognized leaders in autonomous network adoption.](https://www.telecoms.com/partner-content/china-mobile-accelerates-toward-ai-powered-l4-autonomous-network)
-- [T-Mobile is advancing toward intent-based networking, framing the network as "a giant agentic AI platform."](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum)
-- [An Accenture study found 79% of telcos are still at L0/L1, with only 22% expecting to reach L4.](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity)
-- [TM Forum awarded 35 new ANLAV certificates to 21 operators at Innovate Asia 2025, totalling 48 certificates since the programme launched.](https://www.tmforum.org/news-insight/newsroom/tm-forum-accelerates-industry-momentum-toward-autonomous-networks)
-- [The ANLET evaluation tool is being enhanced to reduce subjectivity in ANL assessments.](https://www.tmforum.org/learn/education/autonomous-network-levels-evaluation-tool-anlet/)
-
----
-
-## Key Dimensions Assessed
-
-[ANL assessment evaluates autonomy across five core dimensions using scenario-based questionnaires.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-evaluation-methodology/)
-
-- [**Fault Management** — detection, diagnosis, and recovery](https://www.capgemini.com/solutions/autonomous-networks/)
-- [**Performance Management** — optimization and self-tuning](https://tupl.com/future-trends-in-intelligent-telco-network-automation/)
-- [**Configuration Management** — automated provisioning and changes](https://redhat.com/en/resources/intelligent-framework-for-networks-overview)
-- [**Security Management** — threat detection and response](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
-- [**Service Lifecycle Management** — end-to-end service automation](https://www.incognito.com/blog/autonomous-service-operations)
-
----
-
-## Relevance to Telco Transformation
-
-- [ANL provides a common language for benchmarking network automation maturity across operators and vendors.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-model/)
-- [It helps telcos prioritize AI/ML investment in operations, including AIOps and closed-loop automation.](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
-- [Higher autonomy levels directly reduce OpEx, with China Mobile saving over 3,200 person-years of manual labour.](https://www.telecoms.com/partner-content/china-mobile-accelerates-toward-ai-powered-l4-autonomous-network)
-- [ANL underpins 5G and beyond network management strategies for self-organizing and self-optimizing networks.](https://www.rcrwireless.com/20260519/carriers/road-to-level-4-point-solutions-wall-to-wall-autonomy-tm-forum)
-- [It is increasingly linked to GenAI and agentic AI use cases in network operations.](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
-
----
-
-## ANL Assessment & Gap Analysis
-
-### Why Assess?
-
-[ANL gap analysis is the first step for any CSP to systematically plan and prioritize autonomous network implementation.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-evaluation-methodology/) [TM Forum's ANLET (Autonomous Network Level Evaluation Tool) translates the ANL framework into a practical self-assessment tool that telcos can use to evaluate progress, identify capability gaps, and prioritize investments.](https://www.tmforum.org/learn/education/autonomous-network-levels-evaluation-tool-anlet/) [Since ANLET launched in 2024, 45 telcos worldwide have used it to self-assess in at least one network scenario, and average maturity levels rose by 1.1 points to 3.7 between 2024 and 2025.](https://inform.tmforum.org/features-and-opinion/telco-industry-further-standardizes-autonomous-network-assessment)
-
----
-
-### Assessment Approach: 3-Step Process
-
-[The standard approach to ANL gap analysis follows three sequential steps — assess current state, identify gaps, then build a prioritized roadmap.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/)
-
-```
-Step 1: Current State          Step 2: Gap Analysis          Step 3: Roadmap
-─────────────────────          ────────────────────          ──────────────
-Score each domain              Compare current vs            Prioritize gaps by
-across 5 dimensions            target ANL level              business impact &
-using ANLET criteria           Identify blockers             feasibility
-                               & root causes                 Define initiatives
-```
-
----
-
-### Step 1 — Current State Scoring
-
-[ANLET uses scenario-based questionnaires to assess autonomy maturity across key network domains and operational dimensions.](https://www.tmforum.org/resources/guidebook/gb1059-autonomous-network-level-evaluation-tool-anlet-v1-10/) [Each domain is scored independently — a telco may be at L3 in energy optimization but L1 in change management.](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/)
-
-**Assessment Dimensions (per domain):**
-
-| Dimension | What is Assessed |
-|-----------|-----------------|
-| [Fault Management](https://www.capgemini.com/solutions/autonomous-networks/) | Detection speed, diagnosis accuracy, auto-remediation capability, closed-loop recovery |
-| [Performance Management](https://tupl.com/future-trends-in-intelligent-telco-network-automation/) | KPI collection, threshold automation, predictive optimization, self-tuning |
-| [Configuration Management](https://redhat.com/en/resources/intelligent-framework-for-networks-overview) | Provisioning automation, ZTP maturity, change management, rollback capability |
-| [Security Management](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/) | Threat detection, automated response, containment speed, autonomous recovery |
-| [Service Lifecycle](https://www.incognito.com/blog/autonomous-service-operations) | Order automation, SLA assurance, proactive service management, self-healing |
-
-**Network Domains to Assess:**
-
-| Domain | Typical Current ANL | Industry Leader ANL |
-|--------|-------------------|-------------------|
-| [RAN](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum) | L2–L3 | L4 (China Mobile, Ericsson/TDC) |
-| [Core Network](https://www.capgemini.com/solutions/autonomous-networks/) | L2–L3 | L4 (China Mobile) |
-| [IP / Transport](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/) | L1–L2 | L3–L4 |
-| [OSS / BSS](https://www.infosys.com/iki/perspectives/road-level4-autonomous-networks.html) | L1–L2 | L2–L3 |
-| [Energy](https://www.ericsson.com/en/news/2025/6/tdc-net-and-ericsson-achieves-industry-first-certification-from-tm-forum-of-level-4-autonomy) | L2–L3 | L4 (Ericsson/TDC NET) |
-| [Change Management](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity) | L1 | L2 (industry mean: 1.9) |
-
----
-
-### Step 2 — Gap Analysis Heatmap
-
-[A domain-by-dimension heatmap is the most effective way to visualize where gaps are largest and where quick wins exist.](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/)
-
-**Template — Score current ANL (0–5) per cell:**
-
-| Domain | Fault Mgmt | Perf Mgmt | Config Mgmt | Security | Service Lifecycle | **Avg** |
-|--------|-----------|----------|------------|----------|------------------|---------|
-| RAN | `_` | `_` | `_` | `_` | `_` | `_` |
-| Core | `_` | `_` | `_` | `_` | `_` | `_` |
-| IP/Transport | `_` | `_` | `_` | `_` | `_` | `_` |
-| OSS/BSS | `_` | `_` | `_` | `_` | `_` | `_` |
-| Energy | `_` | `_` | `_` | `_` | `_` | `_` |
-| Change Mgmt | `_` | `_` | `_` | `_` | `_` | `_` |
-| **Avg** | `_` | `_` | `_` | `_` | `_` | `_` |
-
-**Scoring key:**
-
-| Score | Meaning |
-|-------|---------|
-| [0](https://www.ciena.com/insights/what-is/What-Is-an-Autonomous-Network.html) | Fully manual — no tooling or automation exists |
-| [1](https://www.innovile.com/resources/insights/what-is-an-autonomous-network-in-telecom/) | Assisted — alerts and reports exist, humans act |
-| [2](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/) | Partial — predefined automation executes, humans monitor |
-| [3](https://www.capgemini.com/solutions/autonomous-networks/) | Conditional — domain-scoped closed loops with AI/ML |
-| [4](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum) | High — cross-domain autonomy, humans only for exceptions |
-| [5](https://www.tmforum.org/missions/autonomous-networks) | Full — no human involvement in any scenario |
-
----
-
-### Step 3 — Gap Prioritization
-
-[Not all gaps are equal — prioritize by the combination of business impact and implementation feasibility.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/) [Telcos whose most mature automation areas are energy efficiency, service assurance, and network optimization should use those as anchors to expand from.](https://inform.tmforum.org/features-and-opinion/telco-industry-further-standardizes-autonomous-network-assessment)
-
-**Prioritization Matrix:**
-
-```
-         HIGH IMPACT
-              │
-  Quick Wins  │  Strategic Bets
-  ────────────┼────────────────
-  Fill Later  │  Long Game
-              │
-         LOW IMPACT
-    LOW ──────────────── HIGH
-       IMPLEMENTATION
-          EFFORT
-```
-
-**Common gap root causes to investigate:**
-
-| Root Cause | Frequency | Source |
-|-----------|-----------|--------|
-| [Aging BSS/OSS platforms & technical debt](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity) | 47% of telcos | Accenture |
-| [Limited AI/automation engineering talent](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity) | 49% of telcos | Accenture |
-| [Siloed domain tools with no cross-domain APIs](https://www.infosys.com/iki/perspectives/road-level4-autonomous-networks.html) | Common at L2→L3 transition | Infosys |
-| [Lack of closed-loop feedback architecture](https://inform.tmforum.org/research-and-analysis/proofs-of-concept/full-network-autonomy-through-intent-management-enhanced-observability-knowledge-graphs-and-aiops-driven-closed-loops) | Common at L3→L4 transition | TM Forum |
-| [No digital twin or knowledge graph](https://www.ericsson.com/en/blog/2026/4/network-digital-twin-safe-autonomy) | Blocks L4 attainment | Ericsson |
-| [Intent management APIs not implemented](https://www.tmforum.org/learn/topics/intent-based-automation/) | Blocks L4→L5 path | TM Forum |
-
----
-
-### Roadmap Template
-
-[A credible ANL roadmap should sequence initiatives from quick automation wins toward structural architectural changes.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/)
-
-```
-Phase 1 (0–12 months)     Phase 2 (12–24 months)    Phase 3 (24–36 months)
-─────────────────────     ──────────────────────     ──────────────────────
-Baseline ANLET scores     Deploy domain AI/ML        Cross-domain orchestrator
-Fix data/API gaps         Close-loop per domain      Digital twin integration
-ZTP & runbook automation  Expand to 3+ domains       Intent management APIs
-Establish KPIs & KEIs     ANLET re-assessment        Target L4 certification
-```
-
-[TM Forum recommends using Key Effectiveness Indicators (KEIs) — such as automation rate, fault resolution time, provisioning speed, and energy savings — to measure progress between assessments.](https://www.tmforum.org/oda/solutions/anl-solution-packs)
-
----
-
-## Architecture by ANL Level
+## 5. Architecture by ANL Level
 
 [The TM Forum Autonomous Networks Technical Architecture (IG1230) defines how each ANL level maps to a distinct stack of capabilities spanning the network layer, OSS/BSS, AI engine, and intent management plane.](https://www.tmforum.org/resources/introductory-guide/ig1230-autonomous-networks-technical-architecture-v1-1-1/) [Each level progressively shifts operational responsibility across five functions — Execution, Awareness, Analysis, Decision, and Intent — from Personnel (P) to System (S).](https://mapyourtech.com/the-six-levels-of-autonomous-networks-l0-to-l5/)
 
@@ -448,12 +297,153 @@ Establish KPIs & KEIs     ANLET re-assessment        Target L4 certification
 
 ---
 
-## Key Standards & References
+## 6. Industry Status (as of 2026)
+
+- [TM Forum reports a "significant change" milestone — more operators are validating Level 4 attainment in specific network domains.](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum)
+- [Asian telcos, especially China Mobile, are recognized leaders in autonomous network adoption.](https://www.telecoms.com/partner-content/china-mobile-accelerates-toward-ai-powered-l4-autonomous-network)
+- [T-Mobile is advancing toward intent-based networking, framing the network as "a giant agentic AI platform."](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum)
+- [An Accenture study found 79% of telcos are still at L0/L1, with only 22% expecting to reach L4.](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity)
+- [TM Forum awarded 35 new ANLAV certificates to 21 operators at Innovate Asia 2025, totalling 48 certificates since the programme launched.](https://www.tmforum.org/news-insight/newsroom/tm-forum-accelerates-industry-momentum-toward-autonomous-networks)
+- [The ANLET evaluation tool is being enhanced to reduce subjectivity in ANL assessments.](https://www.tmforum.org/learn/education/autonomous-network-levels-evaluation-tool-anlet/)
+
+---
+
+## 7. ANL Assessment & Gap Analysis
+
+### Why Assess?
+
+[ANL gap analysis is the first step for any CSP to systematically plan and prioritize autonomous network implementation.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-evaluation-methodology/) [TM Forum's ANLET translates the ANL framework into a practical self-assessment tool that telcos can use to evaluate progress, identify capability gaps, and prioritize investments.](https://www.tmforum.org/learn/education/autonomous-network-levels-evaluation-tool-anlet/) [Since ANLET launched in 2024, 45 telcos worldwide have used it, and average maturity levels rose by 1.1 points to 3.7 between 2024 and 2025.](https://inform.tmforum.org/features-and-opinion/telco-industry-further-standardizes-autonomous-network-assessment)
+
+---
+
+### Assessment Approach: 3-Step Process
+
+[The standard approach follows three sequential steps — assess current state, identify gaps, then build a prioritized roadmap.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/)
+
+```
+Step 1: Current State          Step 2: Gap Analysis          Step 3: Roadmap
+─────────────────────          ────────────────────          ──────────────
+Score each domain              Compare current vs            Prioritize gaps by
+across 5 dimensions            target ANL level              business impact &
+using ANLET criteria           Identify blockers             feasibility
+                               & root causes                 Define initiatives
+```
+
+---
+
+### Step 1 — Current State Scoring
+
+[ANLET uses scenario-based questionnaires to assess autonomy maturity across key network domains and operational dimensions.](https://www.tmforum.org/resources/guidebook/gb1059-autonomous-network-level-evaluation-tool-anlet-v1-10/) [Each domain is scored independently — a telco may be at L3 in energy optimization but L1 in change management.](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/)
+
+**Assessment Dimensions (per domain):**
+
+| Dimension | What is Assessed |
+|-----------|-----------------|
+| [Fault Management](https://www.capgemini.com/solutions/autonomous-networks/) | Detection speed, diagnosis accuracy, auto-remediation capability, closed-loop recovery |
+| [Performance Management](https://tupl.com/future-trends-in-intelligent-telco-network-automation/) | KPI collection, threshold automation, predictive optimization, self-tuning |
+| [Configuration Management](https://redhat.com/en/resources/intelligent-framework-for-networks-overview) | Provisioning automation, ZTP maturity, change management, rollback capability |
+| [Security Management](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/) | Threat detection, automated response, containment speed, autonomous recovery |
+| [Service Lifecycle](https://www.incognito.com/blog/autonomous-service-operations) | Order automation, SLA assurance, proactive service management, self-healing |
+
+**Network Domains to Assess:**
+
+| Domain | Typical Current ANL | Industry Leader ANL |
+|--------|-------------------|-------------------|
+| [RAN](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum) | L2–L3 | L4 (China Mobile, Ericsson/TDC) |
+| [Core Network](https://www.capgemini.com/solutions/autonomous-networks/) | L2–L3 | L4 (China Mobile) |
+| [IP / Transport](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/) | L1–L2 | L3–L4 |
+| [OSS / BSS](https://www.infosys.com/iki/perspectives/road-level4-autonomous-networks.html) | L1–L2 | L2–L3 |
+| [Energy](https://www.ericsson.com/en/news/2025/6/tdc-net-and-ericsson-achieves-industry-first-certification-from-tm-forum-of-level-4-autonomy) | L2–L3 | L4 (Ericsson/TDC NET) |
+| [Change Management](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity) | L1 | L2 (industry mean: 1.9) |
+
+---
+
+### Step 2 — Gap Analysis Heatmap
+
+[A domain-by-dimension heatmap is the most effective way to visualize where gaps are largest and where quick wins exist.](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/)
+
+**Template — Score current ANL (0–5) per cell:**
+
+| Domain | Fault Mgmt | Perf Mgmt | Config Mgmt | Security | Service Lifecycle | **Avg** |
+|--------|-----------|----------|------------|----------|------------------|---------|
+| RAN | `_` | `_` | `_` | `_` | `_` | `_` |
+| Core | `_` | `_` | `_` | `_` | `_` | `_` |
+| IP/Transport | `_` | `_` | `_` | `_` | `_` | `_` |
+| OSS/BSS | `_` | `_` | `_` | `_` | `_` | `_` |
+| Energy | `_` | `_` | `_` | `_` | `_` | `_` |
+| Change Mgmt | `_` | `_` | `_` | `_` | `_` | `_` |
+| **Avg** | `_` | `_` | `_` | `_` | `_` | `_` |
+
+**Scoring key:**
+
+| Score | Meaning |
+|-------|---------|
+| [0](https://www.ciena.com/insights/what-is/What-Is-an-Autonomous-Network.html) | Fully manual — no tooling or automation exists |
+| [1](https://www.innovile.com/resources/insights/what-is-an-autonomous-network-in-telecom/) | Assisted — alerts and reports exist, humans act |
+| [2](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/) | Partial — predefined automation executes, humans monitor |
+| [3](https://www.capgemini.com/solutions/autonomous-networks/) | Conditional — domain-scoped closed loops with AI/ML |
+| [4](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum) | High — cross-domain autonomy, humans only for exceptions |
+| [5](https://www.tmforum.org/missions/autonomous-networks) | Full — no human involvement in any scenario |
+
+---
+
+### Step 3 — Gap Prioritization
+
+[Not all gaps are equal — prioritize by the combination of business impact and implementation feasibility.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/) [Telcos with mature energy efficiency and service assurance automation should use those as anchors to expand into adjacent domains.](https://inform.tmforum.org/features-and-opinion/telco-industry-further-standardizes-autonomous-network-assessment)
+
+**Prioritization Matrix:**
+
+```
+         HIGH IMPACT
+              │
+  Quick Wins  │  Strategic Bets
+  ────────────┼────────────────
+  Fill Later  │  Long Game
+              │
+         LOW IMPACT
+    LOW ──────────────── HIGH
+       IMPLEMENTATION
+          EFFORT
+```
+
+**Common gap root causes to investigate:**
+
+| Root Cause | Frequency | Source |
+|-----------|-----------|--------|
+| [Aging BSS/OSS platforms & technical debt](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity) | 47% of telcos | Accenture |
+| [Limited AI/automation engineering talent](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity) | 49% of telcos | Accenture |
+| [Siloed domain tools with no cross-domain APIs](https://www.infosys.com/iki/perspectives/road-level4-autonomous-networks.html) | Common at L2→L3 transition | Infosys |
+| [Lack of closed-loop feedback architecture](https://inform.tmforum.org/research-and-analysis/proofs-of-concept/full-network-autonomy-through-intent-management-enhanced-observability-knowledge-graphs-and-aiops-driven-closed-loops) | Common at L3→L4 transition | TM Forum |
+| [No digital twin or knowledge graph](https://www.ericsson.com/en/blog/2026/4/network-digital-twin-safe-autonomy) | Blocks L4 attainment | Ericsson |
+| [Intent management APIs not implemented](https://www.tmforum.org/learn/topics/intent-based-automation/) | Blocks L4→L5 path | TM Forum |
+
+---
+
+### Roadmap Template
+
+[A credible ANL roadmap should sequence initiatives from quick automation wins toward structural architectural changes.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/)
+
+```
+Phase 1 (0–12 months)     Phase 2 (12–24 months)    Phase 3 (24–36 months)
+─────────────────────     ──────────────────────     ──────────────────────
+Baseline ANLET scores     Deploy domain AI/ML        Cross-domain orchestrator
+Fix data/API gaps         Close-loop per domain      Digital twin integration
+ZTP & runbook automation  Expand to 3+ domains       Intent management APIs
+Establish KPIs & KEIs     ANLET re-assessment        Target L4 certification
+```
+
+[TM Forum recommends using Key Effectiveness Indicators (KEIs) — such as automation rate, fault resolution time, provisioning speed, and energy savings — to measure progress between assessments.](https://www.tmforum.org/oda/solutions/anl-solution-packs)
+
+---
+
+## 8. Key Standards & References
 
 | Resource | Description |
 |----------|-------------|
 | [IG1252](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-evaluation-methodology/) | General methodology for ANL evaluation |
 | [IG1392 v2.0.0](https://www.tmforum.org/resources/introductory-guide/ig1392-autonomous-networks-levels-assessment-and-certification-whitepaper-v2-0-0/) | ANL Assessment & Certification Whitepaper |
+| [IG1230 v1.1.1](https://www.tmforum.org/resources/introductory-guide/ig1230-autonomous-networks-technical-architecture-v1-1-1/) | Autonomous Networks Technical Architecture |
+| [GB1059 ANLET v1.10](https://www.tmforum.org/resources/guidebook/gb1059-autonomous-network-level-evaluation-tool-anlet-v1-10/) | Autonomous Network Level Evaluation Tool |
 | [TM Forum ANL Model](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-model/) | Official ANL model education page |
 | [TM Forum ANL Certification Path](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-certification-path/) | Certification guidance for operators |
 | [ANLET Evaluation Tool](https://www.tmforum.org/learn/education/autonomous-network-levels-evaluation-tool-anlet/) | Assessment tool used for ANL validation |
