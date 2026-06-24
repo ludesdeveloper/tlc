@@ -2,9 +2,7 @@
 
 ## What is ANL?
 
-Autonomous Network Levels (ANL) is a maturity framework defined by **TM Forum** to measure how autonomous a telecom network's operations are. It ranges from Level 0 (fully manual) to Level 5 (fully autonomous), analogous to self-driving car autonomy levels.
-
-The standard is grounded in **IG1252** (general methodology) and **IG1392** (assessment & certification whitepaper).
+[Autonomous Network Levels (ANL) is a maturity framework defined by TM Forum to measure how autonomous a telecom network's operations are.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-model/) [It ranges from Level 0 (fully manual) to Level 5 (fully autonomous), analogous to self-driving car autonomy levels.](https://inform.tmforum.org/research-and-analysis/reports/autonomous-networks-exploring-the-evolution-from-level-0-to-level-5) [The standard is grounded in IG1252 (general methodology) and IG1392 (assessment & certification whitepaper).](https://www.tmforum.org/resources/introductory-guide/ig1392-autonomous-networks-levels-assessment-and-certification-whitepaper-v2-0-0/)
 
 ---
 
@@ -12,138 +10,441 @@ The standard is grounded in **IG1252** (general methodology) and **IG1392** (ass
 
 | Level | Name | Description |
 |-------|------|-------------|
-| **L0** | Manual | All operations are manual. Monitoring is assisted but decisions and actions are human-driven. |
-| **L1** | Assisted | System can issue alerts and suggestions, but humans still make decisions and take actions. |
-| **L2** | Partial Autonomy | Automated execution under specific, predefined conditions. Human oversight remains required. |
-| **L3** | Conditional Autonomy | System acts autonomously in defined scenarios. Humans handle exceptions and edge cases. |
-| **L4** | High Autonomy | System independently makes decisions and takes actions in most scenarios. Human input only for exceptional cases. |
-| **L5** | Full Autonomy | Fully autonomous across all scenarios and conditions. No human supervision required. |
+| **L0** | [Manual](https://www.ciena.com/insights/what-is/What-Is-an-Autonomous-Network.html) | All operations are manual. Monitoring is assisted but decisions and actions are human-driven. |
+| **L1** | [Assisted](https://www.innovile.com/resources/insights/what-is-an-autonomous-network-in-telecom/) | System can issue alerts and suggestions, but humans still make decisions and take actions. |
+| **L2** | [Partial Autonomy](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/) | Automated execution under specific, predefined conditions. Human oversight remains required. |
+| **L3** | [Conditional Autonomy](https://www.capgemini.com/solutions/autonomous-networks/) | System acts autonomously in defined scenarios. Humans handle exceptions and edge cases. |
+| **L4** | [High Autonomy](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum) | System independently makes decisions and takes actions in most scenarios. Human input only for exceptional cases. |
+| **L5** | [Full Autonomy](https://www.tmforum.org/missions/autonomous-networks) | Fully autonomous across all scenarios and conditions. No human supervision required. |
 
 ---
 
 ## Use Cases by ANL Level
 
 ### L0 — Manual
-All actions are human-initiated. No automation in place.
+
+[All actions are human-initiated with no automation in place.](https://www.ciena.com/insights/what-is/What-Is-an-Autonomous-Network.html)
 
 | Domain | Use Case Example |
 |--------|-----------------|
-| Fault Management | Engineers manually detect alarms via NMS dashboards and dispatch field teams |
-| Performance | Manual collection of KPIs from network elements via CLI/scripts |
-| Configuration | Manual provisioning of network devices using CLI or vendor GUI |
-| Service | Manual order fulfillment and activation of SIM/broadband services |
+| Fault Management | [Engineers manually detect alarms via NMS dashboards and dispatch field teams](https://www.capgemini.com/solutions/autonomous-networks/) |
+| Performance | [Manual collection of KPIs from network elements via CLI/scripts](https://www.ciena.com/insights/what-is/What-Is-an-Autonomous-Network.html) |
+| Configuration | [Manual provisioning of network devices using CLI or vendor GUI](https://www.innovile.com/resources/insights/what-is-an-autonomous-network-in-telecom/) |
+| Service | [Manual order fulfillment and activation of SIM/broadband services](https://www.incognito.com/blog/autonomous-service-operations) |
 
-> **Real-world status:** 79% of telcos (Accenture, 2025) still operate at L0/L1 due to aging BSS/OSS platforms and technical debt.
+> [79% of telcos (Accenture, 2025) still operate at L0/L1 due to aging BSS/OSS platforms and technical debt.](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity)
 
 ---
 
 ### L1 — Assisted
-System assists humans with alerts, reports, and suggested actions — but humans decide and execute.
+
+[System assists humans with alerts, reports, and suggested actions — but humans decide and execute.](https://www.innovile.com/resources/insights/what-is-an-autonomous-network-in-telecom/)
 
 | Domain | Use Case Example |
 |--------|-----------------|
-| Fault Management | Automated alarm correlation and root cause suggestions surfaced to NOC engineers |
-| Performance | Real-time threshold alerts and auto-generated performance reports |
-| Configuration | Template-based configuration wizards with human approval |
-| Service | Chatbot-assisted customer troubleshooting (tier-1 support) |
-| Change Management | Automated pre-checks before maintenance windows |
+| Fault Management | [Automated alarm correlation and root cause suggestions surfaced to NOC engineers](https://www.capgemini.com/solutions/autonomous-networks/) |
+| Performance | [Real-time threshold alerts and auto-generated performance reports](https://tupl.com/future-trends-in-intelligent-telco-network-automation/) |
+| Configuration | [Template-based configuration wizards with human approval](https://www.innovile.com/resources/insights/what-is-an-autonomous-network-in-telecom/) |
+| Service | [Chatbot-assisted customer troubleshooting (tier-1 support)](https://www.incognito.com/blog/autonomous-service-operations) |
+| Change Management | [Automated pre-checks before maintenance windows](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/) |
 
-> **Note:** Network change management remains hardest — mean autonomy level of just 1.9 across the industry.
+> [Network change management remains the hardest domain — mean autonomy level of just 1.9 across the industry.](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity)
 
 ---
 
 ### L2 — Partial Autonomy
-System executes predefined tasks automatically; humans monitor and retain control.
+
+[System executes predefined tasks automatically; humans monitor and retain control.](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/)
 
 | Domain | Use Case Example |
 |--------|-----------------|
-| Fault Management | Auto-restart of failed network functions (e.g., VNF restart on crash) |
-| Performance | Automated load balancing across cells/links based on thresholds |
-| RAN | Automated antenna parameter adjustment (e.g., T-Mobile's 30,000 antenna tweaks during Winter Storm Fern) |
-| Configuration | Zero-touch provisioning (ZTP) for new network elements |
-| Energy | Scheduled cell sleep/wake cycles during low-traffic hours |
+| Fault Management | [Auto-restart of failed network functions (e.g., VNF restart on crash)](https://tupl.com/future-trends-in-intelligent-telco-network-automation/) |
+| Performance | [Automated load balancing across cells/links based on thresholds](https://tupl.com/future-trends-in-intelligent-telco-network-automation/) |
+| RAN | [Automated antenna parameter adjustment — T-Mobile made 30,000 antenna tweaks during Winter Storm Fern](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum) |
+| Configuration | [Zero-touch provisioning (ZTP) for new network elements](https://redhat.com/en/resources/intelligent-framework-for-networks-overview) |
+| Energy | [Scheduled cell sleep/wake cycles during low-traffic hours](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/) |
 
-> **Real-world status:** 84% of operators are currently in L1–L2. Most automation sits in the L2–L3 band.
+> [84% of operators are currently in L1–L2 and most automation sits in the L2–L3 band.](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/)
 
 ---
 
 ### L3 — Conditional Autonomy
-System autonomously monitors, analyzes, and acts within defined domains. Humans handle edge cases and approve cross-domain actions.
+
+[System autonomously monitors, analyzes, and acts within defined domains; humans handle edge cases and approve cross-domain actions.](https://www.capgemini.com/solutions/autonomous-networks/)
 
 | Domain | Use Case Example |
 |--------|-----------------|
-| Fault Management | Closed-loop fault detection → diagnosis → auto-remediation within a single domain (e.g., core or RAN) |
-| Core Network | Automated scaling and self-healing of core network functions (e.g., UPF, SMF) |
-| RAN | Coverage and capacity optimization with dynamic parameter tuning |
-| Performance | Predictive maintenance triggering automated config changes before degradation |
-| Service Assurance | Automated SLA monitoring with self-correction for private line services |
+| Fault Management | [Closed-loop fault detection → diagnosis → auto-remediation within a single domain (core or RAN)](https://www.capgemini.com/solutions/autonomous-networks/) |
+| Core Network | [Automated scaling and self-healing of core network functions (e.g., UPF, SMF)](https://tupl.com/future-trends-in-intelligent-telco-network-automation/) |
+| RAN | [Coverage and capacity optimization with dynamic parameter tuning](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/) |
+| Performance | [Predictive maintenance triggering automated config changes before degradation](https://tupl.com/future-trends-in-intelligent-telco-network-automation/) |
+| Service Assurance | [Automated SLA monitoring with self-correction for private line services](https://inform.tmforum.org/features-and-opinion/new-tm-forum-project-to-demo-high-value-use-cases-for-level-4-autonomous-networks) |
 
 ---
 
 ### L4 — High Autonomy
-System handles nearly all scenarios autonomously across multiple domains. Humans only involved in truly exceptional or novel cases.
+
+[System handles nearly all scenarios autonomously across multiple domains; humans are only involved in truly exceptional cases.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-model/)
 
 | Domain | Use Case Example |
 |--------|-----------------|
-| Cross-domain Fault Management | Automated fault detection and recovery spanning RAN + core + IP simultaneously |
-| Private Line Quality Assurance | End-to-end service quality monitoring and closed-loop correction without human input |
-| RAN Energy Optimization | AI-driven predictive cell energy management (e.g., Ericsson's certified Predictive Cell Energy Management solution) |
-| Network Provisioning | Intelligent optimal path computation and dynamic resource allocation for new services |
-| Traffic Optimization | Real-time predictive traffic rerouting across domains |
-| Self-healing | Precise root cause analysis triggering automatic service protection and recovery |
+| Cross-domain Fault Management | [Automated fault detection and recovery spanning RAN + core + IP simultaneously](https://inform.tmforum.org/features-and-opinion/new-tm-forum-project-to-demo-high-value-use-cases-for-level-4-autonomous-networks) |
+| Private Line Quality Assurance | [End-to-end service quality monitoring and closed-loop correction without human input](https://inform.tmforum.org/features-and-opinion/new-tm-forum-project-to-demo-high-value-use-cases-for-level-4-autonomous-networks) |
+| RAN Energy Optimization | [AI-driven predictive cell energy management — Ericsson's certified solution on TDC NET in Denmark](https://www.ericsson.com/en/news/2025/6/tdc-net-and-ericsson-achieves-industry-first-certification-from-tm-forum-of-level-4-autonomy) |
+| Network Provisioning | [Intelligent optimal path computation and dynamic resource allocation for new services](https://www.tmforum.org/catalysts/projects/C24.5.756/innovation-pioneer-project-highvalue-scenarios-for-autonomous-networks-level-4) |
+| Traffic Optimization | [Real-time predictive traffic rerouting across multiple network domains](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/) |
+| Self-healing | [Precise root cause analysis triggering automatic service protection and closed-loop recovery](https://inform.tmforum.org/features-and-opinion/new-tm-forum-project-to-demo-high-value-use-cases-for-level-4-autonomous-networks) |
 
-> **Real-world examples:**
-> - **China Mobile** — achieved ANL4 in 8 core use cases; planning nationwide deployment
-> - **Telefónica** — first two ANL4 milestones: *Fractal* (Brazil) and *NetOptimizer* (Germany)
-> - **TDC NET + Ericsson** — first industry-certified L4 autonomy (TM Forum certified)
-> - **20% of operators** have reached L4 in select domains; 35% expect to within 2 years
+**Real-world operator examples:**
+- [**China Mobile** achieved ANL4 in 8 core use cases, delivering 80% reduction in major faults and saving 3,200 person-years of labour and 4 billion kWh of electricity.](https://www.telecoms.com/partner-content/china-mobile-accelerates-toward-ai-powered-l4-autonomous-network)
+- [**TDC NET + Ericsson** achieved the first industry-certified Level 4 validation for RAN Energy Efficiency Optimization, in production since May 2024.](https://www.ericsson.com/en/news/2025/6/tdc-net-and-ericsson-achieves-industry-first-certification-from-tm-forum-of-level-4-autonomy)
+- [**Telefónica Vivo** reached Level 4 in Network Creation and Planning with 90% efficiency gain in route convergence and 60% reduction in budget approval time.](https://www.tmforum.org/news-insight/newsroom/tm-forum-accelerates-industry-momentum-toward-autonomous-networks)
+- [20% of operators have reached L4 in select domains; 35% expect to do so within two years.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/)
 
 ---
 
 ### L5 — Full Autonomy
-Fully self-managing network — no human intervention in any scenario. Theoretical/aspirational for most operators.
+
+[Level 5 is a fully self-managing network with no human intervention required in any scenario — theoretical and aspirational for most operators.](https://inform.tmforum.org/research-and-analysis/reports/autonomous-networks-exploring-the-evolution-from-level-0-to-level-5)
 
 | Domain | Use Case Example |
 |--------|-----------------|
-| End-to-end Operations | Network self-configures, self-heals, self-optimizes across all domains without any human trigger |
-| Intent-based Networking | Operator sets business intent; network autonomously translates and executes at all layers |
-| Security | Autonomous threat detection, containment, and recovery with zero human input |
-| Service Lifecycle | Autonomous service design, launch, scaling, and retirement based on demand signals |
+| End-to-end Operations | [Network self-configures, self-heals, self-optimizes across all domains without any human trigger](https://inform.tmforum.org/research-and-analysis/reports/autonomous-networks-exploring-the-evolution-from-level-0-to-level-5) |
+| Intent-based Networking | [Operator sets business intent; network autonomously translates and executes at all layers](https://www.tmforum.org/missions/autonomous-networks) |
+| Security | [Autonomous threat detection, containment, and recovery with zero human input](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/) |
+| Service Lifecycle | [Autonomous service design, launch, scaling, and retirement based on demand signals](https://tupl.com/future-trends-in-intelligent-telco-network-automation/) |
 
-> **Real-world status:** Google Fiber reportedly targeted L5 for its backbone network by end of 2025. L5 remains largely aspirational for most operators.
+> [Google Fiber reportedly targeted L5 for its backbone network by end of 2025, but L5 remains largely aspirational across the industry.](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum)
 
 ---
 
 ## Industry Status (as of 2026)
 
-- **TM Forum** reports a "significant change" milestone — more operators are validating Level 4 attainment in specific network domains.
-- **Asian telcos** (e.g., China Mobile) are recognized leaders in autonomous network adoption.
-- **T-Mobile (US)** is advancing toward intent-based networking, framing the network as "a giant agentic AI platform."
-- An **Accenture study** found **79% of telcos are still at L0/L1**, with only **22%** expecting to reach L4.
-- TM Forum has awarded **20+ ANL assessment certificates** to multiple operators by end of 2025.
-- The assessment tool **ANLET** (AN Level Evaluation Tool) is being enhanced to reduce subjectivity.
+- [TM Forum reports a "significant change" milestone — more operators are validating Level 4 attainment in specific network domains.](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum)
+- [Asian telcos, especially China Mobile, are recognized leaders in autonomous network adoption.](https://www.telecoms.com/partner-content/china-mobile-accelerates-toward-ai-powered-l4-autonomous-network)
+- [T-Mobile is advancing toward intent-based networking, framing the network as "a giant agentic AI platform."](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum)
+- [An Accenture study found 79% of telcos are still at L0/L1, with only 22% expecting to reach L4.](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity)
+- [TM Forum awarded 35 new ANLAV certificates to 21 operators at Innovate Asia 2025, totalling 48 certificates since the programme launched.](https://www.tmforum.org/news-insight/newsroom/tm-forum-accelerates-industry-momentum-toward-autonomous-networks)
+- [The ANLET evaluation tool is being enhanced to reduce subjectivity in ANL assessments.](https://www.tmforum.org/learn/education/autonomous-network-levels-evaluation-tool-anlet/)
 
 ---
 
 ## Key Dimensions Assessed
 
-ANL assessment typically evaluates autonomy across these dimensions:
+[ANL assessment evaluates autonomy across five core dimensions using scenario-based questionnaires.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-evaluation-methodology/)
 
-- **Fault Management** — detection, diagnosis, and recovery
-- **Performance Management** — optimization and self-tuning
-- **Configuration Management** — automated provisioning and changes
-- **Security Management** — threat detection and response
-- **Service Lifecycle Management** — end-to-end service automation
+- [**Fault Management** — detection, diagnosis, and recovery](https://www.capgemini.com/solutions/autonomous-networks/)
+- [**Performance Management** — optimization and self-tuning](https://tupl.com/future-trends-in-intelligent-telco-network-automation/)
+- [**Configuration Management** — automated provisioning and changes](https://redhat.com/en/resources/intelligent-framework-for-networks-overview)
+- [**Security Management** — threat detection and response](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
+- [**Service Lifecycle Management** — end-to-end service automation](https://www.incognito.com/blog/autonomous-service-operations)
 
 ---
 
 ## Relevance to Telco Transformation
 
-- ANL provides a **common language** for benchmarking network automation maturity.
-- Helps telcos prioritize **AI/ML investment** in operations (AIOps, closed-loop automation).
-- Directly tied to **cost efficiency** goals — higher autonomy = lower OpEx.
-- Underpins **5G and beyond** network management strategies.
-- Increasingly linked to **GenAI and agentic AI** use cases in network operations.
+- [ANL provides a common language for benchmarking network automation maturity across operators and vendors.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-model/)
+- [It helps telcos prioritize AI/ML investment in operations, including AIOps and closed-loop automation.](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
+- [Higher autonomy levels directly reduce OpEx, with China Mobile saving over 3,200 person-years of manual labour.](https://www.telecoms.com/partner-content/china-mobile-accelerates-toward-ai-powered-l4-autonomous-network)
+- [ANL underpins 5G and beyond network management strategies for self-organizing and self-optimizing networks.](https://www.rcrwireless.com/20260519/carriers/road-to-level-4-point-solutions-wall-to-wall-autonomy-tm-forum)
+- [It is increasingly linked to GenAI and agentic AI use cases in network operations.](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
+
+---
+
+## ANL Assessment & Gap Analysis
+
+### Why Assess?
+
+[ANL gap analysis is the first step for any CSP to systematically plan and prioritize autonomous network implementation.](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-evaluation-methodology/) [TM Forum's ANLET (Autonomous Network Level Evaluation Tool) translates the ANL framework into a practical self-assessment tool that telcos can use to evaluate progress, identify capability gaps, and prioritize investments.](https://www.tmforum.org/learn/education/autonomous-network-levels-evaluation-tool-anlet/) [Since ANLET launched in 2024, 45 telcos worldwide have used it to self-assess in at least one network scenario, and average maturity levels rose by 1.1 points to 3.7 between 2024 and 2025.](https://inform.tmforum.org/features-and-opinion/telco-industry-further-standardizes-autonomous-network-assessment)
+
+---
+
+### Assessment Approach: 3-Step Process
+
+[The standard approach to ANL gap analysis follows three sequential steps — assess current state, identify gaps, then build a prioritized roadmap.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/)
+
+```
+Step 1: Current State          Step 2: Gap Analysis          Step 3: Roadmap
+─────────────────────          ────────────────────          ──────────────
+Score each domain              Compare current vs            Prioritize gaps by
+across 5 dimensions            target ANL level              business impact &
+using ANLET criteria           Identify blockers             feasibility
+                               & root causes                 Define initiatives
+```
+
+---
+
+### Step 1 — Current State Scoring
+
+[ANLET uses scenario-based questionnaires to assess autonomy maturity across key network domains and operational dimensions.](https://www.tmforum.org/resources/guidebook/gb1059-autonomous-network-level-evaluation-tool-anlet-v1-10/) [Each domain is scored independently — a telco may be at L3 in energy optimization but L1 in change management.](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/)
+
+**Assessment Dimensions (per domain):**
+
+| Dimension | What is Assessed |
+|-----------|-----------------|
+| [Fault Management](https://www.capgemini.com/solutions/autonomous-networks/) | Detection speed, diagnosis accuracy, auto-remediation capability, closed-loop recovery |
+| [Performance Management](https://tupl.com/future-trends-in-intelligent-telco-network-automation/) | KPI collection, threshold automation, predictive optimization, self-tuning |
+| [Configuration Management](https://redhat.com/en/resources/intelligent-framework-for-networks-overview) | Provisioning automation, ZTP maturity, change management, rollback capability |
+| [Security Management](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/) | Threat detection, automated response, containment speed, autonomous recovery |
+| [Service Lifecycle](https://www.incognito.com/blog/autonomous-service-operations) | Order automation, SLA assurance, proactive service management, self-healing |
+
+**Network Domains to Assess:**
+
+| Domain | Typical Current ANL | Industry Leader ANL |
+|--------|-------------------|-------------------|
+| [RAN](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum) | L2–L3 | L4 (China Mobile, Ericsson/TDC) |
+| [Core Network](https://www.capgemini.com/solutions/autonomous-networks/) | L2–L3 | L4 (China Mobile) |
+| [IP / Transport](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/) | L1–L2 | L3–L4 |
+| [OSS / BSS](https://www.infosys.com/iki/perspectives/road-level4-autonomous-networks.html) | L1–L2 | L2–L3 |
+| [Energy](https://www.ericsson.com/en/news/2025/6/tdc-net-and-ericsson-achieves-industry-first-certification-from-tm-forum-of-level-4-autonomy) | L2–L3 | L4 (Ericsson/TDC NET) |
+| [Change Management](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity) | L1 | L2 (industry mean: 1.9) |
+
+---
+
+### Step 2 — Gap Analysis Heatmap
+
+[A domain-by-dimension heatmap is the most effective way to visualize where gaps are largest and where quick wins exist.](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/)
+
+**Template — Score current ANL (0–5) per cell:**
+
+| Domain | Fault Mgmt | Perf Mgmt | Config Mgmt | Security | Service Lifecycle | **Avg** |
+|--------|-----------|----------|------------|----------|------------------|---------|
+| RAN | `_` | `_` | `_` | `_` | `_` | `_` |
+| Core | `_` | `_` | `_` | `_` | `_` | `_` |
+| IP/Transport | `_` | `_` | `_` | `_` | `_` | `_` |
+| OSS/BSS | `_` | `_` | `_` | `_` | `_` | `_` |
+| Energy | `_` | `_` | `_` | `_` | `_` | `_` |
+| Change Mgmt | `_` | `_` | `_` | `_` | `_` | `_` |
+| **Avg** | `_` | `_` | `_` | `_` | `_` | `_` |
+
+**Scoring key:**
+
+| Score | Meaning |
+|-------|---------|
+| [0](https://www.ciena.com/insights/what-is/What-Is-an-Autonomous-Network.html) | Fully manual — no tooling or automation exists |
+| [1](https://www.innovile.com/resources/insights/what-is-an-autonomous-network-in-telecom/) | Assisted — alerts and reports exist, humans act |
+| [2](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/) | Partial — predefined automation executes, humans monitor |
+| [3](https://www.capgemini.com/solutions/autonomous-networks/) | Conditional — domain-scoped closed loops with AI/ML |
+| [4](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum) | High — cross-domain autonomy, humans only for exceptions |
+| [5](https://www.tmforum.org/missions/autonomous-networks) | Full — no human involvement in any scenario |
+
+---
+
+### Step 3 — Gap Prioritization
+
+[Not all gaps are equal — prioritize by the combination of business impact and implementation feasibility.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/) [Telcos whose most mature automation areas are energy efficiency, service assurance, and network optimization should use those as anchors to expand from.](https://inform.tmforum.org/features-and-opinion/telco-industry-further-standardizes-autonomous-network-assessment)
+
+**Prioritization Matrix:**
+
+```
+         HIGH IMPACT
+              │
+  Quick Wins  │  Strategic Bets
+  ────────────┼────────────────
+  Fill Later  │  Long Game
+              │
+         LOW IMPACT
+    LOW ──────────────── HIGH
+       IMPLEMENTATION
+          EFFORT
+```
+
+**Common gap root causes to investigate:**
+
+| Root Cause | Frequency | Source |
+|-----------|-----------|--------|
+| [Aging BSS/OSS platforms & technical debt](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity) | 47% of telcos | Accenture |
+| [Limited AI/automation engineering talent](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity) | 49% of telcos | Accenture |
+| [Siloed domain tools with no cross-domain APIs](https://www.infosys.com/iki/perspectives/road-level4-autonomous-networks.html) | Common at L2→L3 transition | Infosys |
+| [Lack of closed-loop feedback architecture](https://inform.tmforum.org/research-and-analysis/proofs-of-concept/full-network-autonomy-through-intent-management-enhanced-observability-knowledge-graphs-and-aiops-driven-closed-loops) | Common at L3→L4 transition | TM Forum |
+| [No digital twin or knowledge graph](https://www.ericsson.com/en/blog/2026/4/network-digital-twin-safe-autonomy) | Blocks L4 attainment | Ericsson |
+| [Intent management APIs not implemented](https://www.tmforum.org/learn/topics/intent-based-automation/) | Blocks L4→L5 path | TM Forum |
+
+---
+
+### Roadmap Template
+
+[A credible ANL roadmap should sequence initiatives from quick automation wins toward structural architectural changes.](https://www.bain.com/insights/accelerating-autonomous-networks-a-reality-check-for-telcos/)
+
+```
+Phase 1 (0–12 months)     Phase 2 (12–24 months)    Phase 3 (24–36 months)
+─────────────────────     ──────────────────────     ──────────────────────
+Baseline ANLET scores     Deploy domain AI/ML        Cross-domain orchestrator
+Fix data/API gaps         Close-loop per domain      Digital twin integration
+ZTP & runbook automation  Expand to 3+ domains       Intent management APIs
+Establish KPIs & KEIs     ANLET re-assessment        Target L4 certification
+```
+
+[TM Forum recommends using Key Effectiveness Indicators (KEIs) — such as automation rate, fault resolution time, provisioning speed, and energy savings — to measure progress between assessments.](https://www.tmforum.org/oda/solutions/anl-solution-packs)
+
+---
+
+## Architecture by ANL Level
+
+[The TM Forum Autonomous Networks Technical Architecture (IG1230) defines how each ANL level maps to a distinct stack of capabilities spanning the network layer, OSS/BSS, AI engine, and intent management plane.](https://www.tmforum.org/resources/introductory-guide/ig1230-autonomous-networks-technical-architecture-v1-1-1/) [Each level progressively shifts operational responsibility across five functions — Execution, Awareness, Analysis, Decision, and Intent — from Personnel (P) to System (S).](https://mapyourtech.com/the-six-levels-of-autonomous-networks-l0-to-l5/)
+
+### Capability Responsibility Matrix
+
+[The table below shows how each operational function shifts from human (P) to system (S) as autonomy increases.](https://mapyourtech.com/the-six-levels-of-autonomous-networks-l0-to-l5/)
+
+| Function | L0 | L1 | L2 | L3 | L4 | L5 |
+|----------|----|----|----|----|----|----|
+| [Execution](https://mapyourtech.com/the-six-levels-of-autonomous-networks-l0-to-l5/) | P | S | S | S | S | S |
+| [Awareness](https://mapyourtech.com/the-six-levels-of-autonomous-networks-l0-to-l5/) | P | P | P/S | P/S | S | S |
+| [Analysis](https://mapyourtech.com/the-six-levels-of-autonomous-networks-l0-to-l5/) | P | P | P | P/S | S | S |
+| [Decision](https://mapyourtech.com/the-six-levels-of-autonomous-networks-l0-to-l5/) | P | P | P | P/S | S | S |
+| [Intent/Experience](https://mapyourtech.com/the-six-levels-of-autonomous-networks-l0-to-l5/) | P | P | P | P | P/S | S |
+
+> P = Personnel (human) &nbsp;|&nbsp; S = System (automated) &nbsp;|&nbsp; P/S = Shared
+
+---
+
+### L0 Architecture — Manual Stack
+
+[At L0, the architecture is a traditional NMS/OSS stack with no automation layer — all intelligence sits with human operators.](https://www.ciena.com/insights/what-is/What-Is-an-Autonomous-Network.html)
+
+```
+┌─────────────────────────────────┐
+│         Human Operator          │  ← All decisions here
+├─────────────────────────────────┤
+│     NMS / Element Manager       │  ← Dashboard & CLI access
+├─────────────────────────────────┤
+│       Network Elements          │  ← RAN, Core, IP, Transport
+└─────────────────────────────────┘
+```
+
+[Key tools: Network Management System (NMS), Element Management System (EMS), CLI, vendor GUIs.](https://www.nokia.com/bell-labs/bell-labs-consulting/articles/autonomous-networks-what-is-the-current-state-and-how-to-move-forward/) [No feedback loop — faults are detected reactively after impact occurs.](https://www.capgemini.com/solutions/autonomous-networks/)
+
+---
+
+### L1 Architecture — Assisted Stack
+
+[At L1, a basic analytics and alerting layer is added above the NMS to surface recommendations to human operators.](https://www.innovile.com/resources/insights/what-is-an-autonomous-network-in-telecom/)
+
+```
+┌─────────────────────────────────┐
+│         Human Operator          │  ← Decides & acts
+├─────────────────────────────────┤
+│   Analytics & Alerting Layer    │  ← Threshold alerts, reports, suggestions
+├─────────────────────────────────┤
+│     NMS / OSS / BSS             │  ← Data aggregation
+├─────────────────────────────────┤
+│       Network Elements          │
+└─────────────────────────────────┘
+```
+
+[Key additions: rule-based alarm correlation engine, KPI dashboards, auto-generated reports, and basic recommendation systems.](https://www.capgemini.com/solutions/autonomous-networks/) [The human operator remains the sole decision-maker and executor.](https://www.innovile.com/resources/insights/what-is-an-autonomous-network-in-telecom/)
+
+---
+
+### L2 Architecture — Partial Automation Stack
+
+[At L2, a policy engine and workflow automation layer enables the system to execute predefined tasks without human triggers.](https://redhat.com/en/resources/intelligent-framework-for-networks-overview)
+
+```
+┌─────────────────────────────────┐
+│         Human Operator          │  ← Monitors, approves exceptions
+├─────────────────────────────────┤
+│   Policy Engine / Workflow      │  ← Rule-based auto-execution
+│   Automation (e.g. ZTP, ITSM)  │
+├─────────────────────────────────┤
+│   Analytics & Alerting Layer    │
+├─────────────────────────────────┤
+│     NMS / OSS / BSS             │
+├─────────────────────────────────┤
+│       Network Elements          │
+└─────────────────────────────────┘
+```
+
+[Key additions: Zero-Touch Provisioning (ZTP), runbook automation, ITSM integration, and basic closed-loop execution within a single domain.](https://redhat.com/en/resources/intelligent-framework-for-networks-overview) [Feedback loops are rule-based — if X then Y — with no predictive or learning capability.](https://www.nokia.com/bell-labs/bell-labs-consulting/articles/autonomous-networks-what-is-the-current-state-and-how-to-move-forward/)
+
+---
+
+### L3 Architecture — Conditional Autonomy Stack
+
+[At L3, an AI/ML engine is introduced to enable context-aware, predictive analysis and autonomous action within a defined domain.](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
+
+```
+┌─────────────────────────────────┐
+│         Human Operator          │  ← Handles edge cases, cross-domain approvals
+├─────────────────────────────────┤
+│       AI / ML Engine            │  ← Predictive analytics, root cause analysis
+│   (Domain-scoped closed loop)   │  ← MAPE-K: Monitor→Analyze→Plan→Execute
+├─────────────────────────────────┤
+│   Policy Engine / Workflow      │
+├─────────────────────────────────┤
+│   NMS / OSS / BSS               │
+├─────────────────────────────────┤
+│       Network Elements          │
+└─────────────────────────────────┘
+```
+
+[Key additions: ML-based anomaly detection, predictive maintenance, domain-scoped closed-loop control using the MAPE-K model (Monitor, Analyze, Plan, Execute, Knowledge).](https://inform.tmforum.org/research-and-analysis/proofs-of-concept/full-network-autonomy-through-intent-management-enhanced-observability-knowledge-graphs-and-aiops-driven-closed-loops) [The closed loop operates within a single domain — cross-domain actions still require human approval.](https://www.capgemini.com/solutions/autonomous-networks/)
+
+---
+
+### L4 Architecture — High Autonomy Stack
+
+[At L4, a cross-domain orchestration layer, digital twin, and intent management plane are added to enable system-wide autonomous decision-making.](https://www.tmforum.org/resources/introductory-guide/ig1230-autonomous-networks-technical-architecture-v1-1-1/)
+
+```
+┌─────────────────────────────────────────┐
+│         Human Operator                  │  ← Intent setting, exceptional cases only
+├─────────────────────────────────────────┤
+│       Intent Management Plane           │  ← Translates business intent to network actions
+├─────────────────────────────────────────┤
+│   Cross-Domain AI Orchestrator          │  ← Multi-domain closed-loop, agentic AI
+│   + Knowledge Graph + Digital Twin      │  ← Network state simulation & prediction
+├─────────────────────────────────────────┤
+│   Domain AI Engines (RAN / Core / IP)   │  ← Per-domain MAPE-K closed loops
+├─────────────────────────────────────────┤
+│   NMS / OSS / BSS (API-first)           │
+├─────────────────────────────────────────┤
+│       Network Elements                  │
+└─────────────────────────────────────────┘
+```
+
+[Key additions: intent management APIs (TM Forum TMF921), cross-domain AI orchestrator, knowledge graph for network topology reasoning, and a digital twin for safe autonomous decision simulation before execution.](https://inform.tmforum.org/research-and-analysis/proofs-of-concept/full-network-autonomy-through-intent-management-enhanced-observability-knowledge-graphs-and-aiops-driven-closed-loops) [The digital twin acts as a sandbox — the system tests proposed changes in simulation before applying them to the live network.](https://www.ericsson.com/en/blog/2026/4/network-digital-twin-safe-autonomy) [Agentic AI models coordinate across RAN, core, and IP domains simultaneously to resolve faults and optimize performance.](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
+
+---
+
+### L5 Architecture — Full Autonomy Stack
+
+[At L5, the intent management plane absorbs all human operational roles — the operator interacts only at the business outcome level.](https://www.tmforum.org/missions/autonomous-networks)
+
+```
+┌─────────────────────────────────────────┐
+│         Business Outcome Layer          │  ← Operator sets goals, not configs
+├─────────────────────────────────────────┤
+│       Cognitive Intent Engine           │  ← Self-learns, self-updates intent models
+├─────────────────────────────────────────┤
+│   Fully Autonomous AI Orchestrator      │  ← All domains, all scenarios, no human trigger
+│   + Self-evolving Knowledge Graph       │
+│   + Predictive Digital Twin             │
+├─────────────────────────────────────────┤
+│   Self-managing Network Elements        │  ← Zero-touch at hardware/software layer
+└─────────────────────────────────────────┘
+```
+
+[Key additions: cognitive intent engine that self-learns and evolves without human reprogramming, a self-updating knowledge graph reflecting real-time network state, and fully autonomous closed loops across all domains and all failure scenarios.](https://inform.tmforum.org/features-and-opinion/introducing-tm-forums-autonomous-network-mission-the-roadmap-to-true-autonomy-in-telecom) [L5 requires the network to handle scenarios it has never encountered before — a level of generalization not yet achieved in production.](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum)
+
+---
+
+### Architecture Component Summary
+
+[The following components progressively appear as ANL level increases, forming the complete autonomous network stack.](https://www.tmforum.org/resources/introductory-guide/ig1230-autonomous-networks-technical-architecture-v1-1-1/)
+
+| Component | L0 | L1 | L2 | L3 | L4 | L5 |
+|-----------|----|----|----|----|----|----|
+| [NMS / EMS](https://www.nokia.com/bell-labs/bell-labs-consulting/articles/autonomous-networks-what-is-the-current-state-and-how-to-move-forward/) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Analytics & Alerting](https://www.capgemini.com/solutions/autonomous-networks/) | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Policy / Workflow Automation (ZTP, ITSM)](https://redhat.com/en/resources/intelligent-framework-for-networks-overview) | — | — | ✓ | ✓ | ✓ | ✓ |
+| [Domain AI / ML Engine (MAPE-K)](https://inform.tmforum.org/research-and-analysis/proofs-of-concept/full-network-autonomy-through-intent-management-enhanced-observability-knowledge-graphs-and-aiops-driven-closed-loops) | — | — | — | ✓ | ✓ | ✓ |
+| [Cross-Domain AI Orchestrator](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/) | — | — | — | — | ✓ | ✓ |
+| [Knowledge Graph](https://inform.tmforum.org/research-and-analysis/proofs-of-concept/full-network-autonomy-through-intent-management-enhanced-observability-knowledge-graphs-and-aiops-driven-closed-loops) | — | — | — | — | ✓ | ✓ |
+| [Digital Twin](https://www.ericsson.com/en/blog/2026/4/network-digital-twin-safe-autonomy) | — | — | — | — | ✓ | ✓ |
+| [Intent Management Plane](https://www.tmforum.org/learn/topics/intent-based-automation/) | — | — | — | — | ✓ | ✓ |
+| [Cognitive / Self-learning Engine](https://inform.tmforum.org/features-and-opinion/introducing-tm-forums-autonomous-network-mission-the-roadmap-to-true-autonomy-in-telecom) | — | — | — | — | — | ✓ |
 
 ---
 
@@ -151,23 +452,9 @@ ANL assessment typically evaluates autonomy across these dimensions:
 
 | Resource | Description |
 |----------|-------------|
-| [IG1252](https://www.tmforum.org) | General methodology for ANL evaluation |
+| [IG1252](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-evaluation-methodology/) | General methodology for ANL evaluation |
 | [IG1392 v2.0.0](https://www.tmforum.org/resources/introductory-guide/ig1392-autonomous-networks-levels-assessment-and-certification-whitepaper-v2-0-0/) | ANL Assessment & Certification Whitepaper |
 | [TM Forum ANL Model](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-model/) | Official ANL model education page |
 | [TM Forum ANL Certification Path](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-certification-path/) | Certification guidance for operators |
-
----
-
-## Sources
-
-- [Telcos hit Level 4 autonomous network milestone — Fierce Network](https://www.fierce-network.com/cloud/telcos-hit-level-4-autonomous-network-milestone-says-tm-forum)
-- [Autonomous networks: Level 0 to Level 5 — TM Forum Inform](https://inform.tmforum.org/research-and-analysis/reports/autonomous-networks-exploring-the-evolution-from-level-0-to-level-5)
-- [Autonomous Network Levels (ANL) Model — TM Forum](https://www.tmforum.org/learn/education/autonomous-network-levels-anl-model/)
-- [IG1392 ANL Assessment & Certification Whitepaper — TM Forum](https://www.tmforum.org/resources/introductory-guide/ig1392-autonomous-networks-levels-assessment-and-certification-whitepaper-v2-0-0/)
-- [Road to Level 4 — RCR Wireless](https://www.rcrwireless.com/20260519/carriers/road-to-level-4-point-solutions-wall-to-wall-autonomy-tm-forum)
-- [Accenture: 79% of telcos still at L0/L1 — Fierce Network](https://www.fierce-network.com/broadband/accenture-79-telcos-still-level-01-autonomous-networks-maturity)
-- [High-value use cases for L4 autonomous networks — TM Forum Inform](https://inform.tmforum.org/features-and-opinion/new-tm-forum-project-to-demo-high-value-use-cases-for-level-4-autonomous-networks)
-- [TDC NET + Ericsson L4 certification — Ericsson](https://www.ericsson.com/en/news/2025/6/tdc-net-and-ericsson-achieves-industry-first-certification-from-tm-forum-of-level-4-autonomy)
-- [Is your telco winning the race to autonomous networks? — Bain & Company](https://www.bain.com/insights/is-your-telco-winning-the-race-to-autonomous-networks/)
-- [How telcos build autonomous networks with agentic AI — NVIDIA](https://developer.nvidia.com/blog/how-telcos-build-autonomous-networks-with-agentic-ai/)
-- [What is an autonomous network? — Ciena](https://www.ciena.com/insights/what-is/What-Is-an-Autonomous-Network.html)
+| [ANLET Evaluation Tool](https://www.tmforum.org/learn/education/autonomous-network-levels-evaluation-tool-anlet/) | Assessment tool used for ANL validation |
+| [AN Resources Hub](https://www.tmforum.org/topics/an-resources/) | All TM Forum autonomous network resources |
